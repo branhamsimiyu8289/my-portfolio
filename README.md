@@ -12,7 +12,8 @@ A responsive, high-performance personal developer portfolio built with semantic 
   - Execute commands (`help`, `whoami`, `about`, `skills`, `projects`, `filter <category>`, `experience`, `testimonials`, `stats`, `theme`, `clear`).
   - Realistic multi-tab panel: Terminal, Problems (0 errors, 0 warnings), Output, Debug Console, and Forwarded Ports (`:8000`, `:8080`).
 - **Interactive Project Filtering:**
-  - Dynamic filtering by domain: `All Projects (7)`, `Python & APIs (4)`, `Web & PWAs (3)`, `Data & ML (2)`.
+  - Dynamic filtering by domain: `All Projects (9)`, `Python & APIs (6)`, `Web & PWAs (4)`, `Data & ML (4)`.
+  - Includes all GitHub pinned projects (Kiambu Poultry Farm, SMP Tracker, Amerix Health App, AI Masterclass II Hub, SMP Command Centre, 28-Day Fitness Analysis) alongside Kichuma Structures and Titans Cabinet.
   - Live modal previews and CLI outputs for terminal projects.
 - **Developer Journey & Timeline:**
   - Git commit-style journey showing career path, AI Masterclass specialization, and full-stack engineering milestones.

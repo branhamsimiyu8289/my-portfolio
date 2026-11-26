@@ -263,32 +263,54 @@
 
         <!-- Category Filters -->
         <div class="project-filters" role="tablist" aria-label="Project category filters">
-          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> All Projects <span class="filter-count">7</span></button>
-          <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false"><i class="fa-brands fa-python" aria-hidden="true"></i> Python &amp; APIs <span class="filter-count">4</span></button>
-          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false"><i class="fa-solid fa-globe" aria-hidden="true"></i> Web &amp; PWAs <span class="filter-count">3</span></button>
-          <button type="button" class="filter-btn" data-filter="data" role="tab" aria-selected="false"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Data &amp; ML <span class="filter-count">2</span></button>
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> All Projects <span class="filter-count">9</span></button>
+          <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false"><i class="fa-brands fa-python" aria-hidden="true"></i> Python &amp; APIs <span class="filter-count">6</span></button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false"><i class="fa-solid fa-globe" aria-hidden="true"></i> Web &amp; PWAs <span class="filter-count">4</span></button>
+          <button type="button" class="filter-btn" data-filter="data" role="tab" aria-selected="false"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Data &amp; ML <span class="filter-count">4</span></button>
         </div>
 
         <div class="project-list">
 
-          <article id="proj-kichuma" class="win project" data-category="web">
+          <article id="proj-poultry" class="win project" data-category="python web">
             <div class="win-bar">
-              <span class="file"><i class="fa-brands fa-html5" aria-hidden="true"></i> kichuma_structures.html</span>
-              <span class="kind">Website</span>
+              <span class="file"><i class="fa-brands fa-python" aria-hidden="true"></i> poultry_farm_api.py</span>
+              <span class="kind">Full-stack App</span>
             </div>
             <div class="project-body grid md:grid-cols-2 gap-8">
               <div>
-                <h3>Kichuma Structures website</h3>
-                <div class="tool-chips" aria-label="Tools used"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>WordPress</span></div>
-                <div class="project-links"><button class="plink plink-see" type="button" data-name="Kichuma Structures website" data-demo="https://kichuma-structures.vercel.app" data-repo="https://github.com/branhamsimiyu8289"><i class="fa-solid fa-eye" aria-hidden="true"></i> Live Demo</button><a class="plink plink-live" href="https://kichuma-structures.vercel.app" target="_blank" rel="noopener" aria-label="Kichuma Structures website, live site"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live site</a></div>
+                <h3>Kiambu Poultry Farm System</h3>
+                <div class="tool-chips" aria-label="Tools used"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>Uvicorn</span><span>HTML5</span><span>JavaScript</span></div>
+                <div class="project-links"><button class="plink plink-see" type="button" data-name="Kiambu Poultry Farm System" data-demo="https://egg-production-tracker-v8w1.onrender.com/" data-repo="https://github.com/branhamsimiyu8289/poultry-farm"><i class="fa-solid fa-eye" aria-hidden="true"></i> Live Demo</button><a class="plink plink-live" href="https://egg-production-tracker-v8w1.onrender.com/" target="_blank" rel="noopener" aria-label="Kiambu Poultry Farm System, live app"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live site</a><a class="plink" href="https://github.com/branhamsimiyu8289/poultry-farm" target="_blank" rel="noopener" aria-label="Kiambu Poultry Farm on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a></div>
               </div>
               <dl class="case">
                 <dt>Problem</dt>
-                <dd>The structural engineering and construction provider lacked a modern digital presence to showcase their portfolio to prospective clients.</dd>
+                <dd>Agricultural and poultry farm operations struggled with paper-based egg logging across multiple sheds, manual 30-egg tray conversions, and slow weekly reconciliations.</dd>
                 <dt>Solution</dt>
-                <dd>A clean, responsive and professional website tailored to highlight engineering projects and service offerings.</dd>
+                <dd>A full-stack production dashboard backed by a FastAPI REST API and SQLite database that logs per-shed egg collections, calculates running tray conversions, and compiles 7-day reports shareable to WhatsApp.</dd>
                 <dt>Result</dt>
-                <dd class="result">Increased online visibility and a polished brand image that drives higher client engagement and inquiries.</dd>
+                <dd class="result">Eliminated logging discrepancies, automated tray count calculations, and enabled one-click WhatsApp summary distribution with interactive OpenAPI documentation.</dd>
+              </dl>
+            </div>
+          </article>
+
+          <article id="proj-smp" class="win project" data-category="python data">
+            <div class="win-bar">
+              <span class="file"><i class="fa-brands fa-python" aria-hidden="true"></i> main.py</span>
+              <span class="kind">Check-in app</span>
+            </div>
+            <div class="project-body grid md:grid-cols-2 gap-8">
+              <div>
+                <h3>SMP Tracker</h3>
+                <div class="tool-chips" aria-label="Tools used"><span>Python</span><span>FastAPI</span><span>Machine Learning</span><span>Uvicorn</span><span>HTML5</span><span>JavaScript</span></div>
+                <div class="project-links"><button class="plink plink-see" type="button" data-name="SMP Tracker" data-output="out-smp" data-repo="https://github.com/branhamsimiyu8289/smp-tracker"><i class="fa-solid fa-eye" aria-hidden="true"></i> Live Demo</button><a class="plink" href="https://github.com/branhamsimiyu8289/smp-tracker" target="_blank" rel="noopener" aria-label="SMP Tracker on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a></div>
+              </div>
+              <dl class="case">
+                <dt>Problem</dt>
+                <dd>Collecting daily wellness check-ins (sleep, water and steps) from participants makes it hard to see who reached the daily goal and predict habit adherence.</dd>
+                <dt>Solution</dt>
+                <dd>A browser check-in form backed by a FastAPI service that validates submissions, checks the 10,000-step goal on the server, and utilizes machine learning to predict goal achievement.</dd>
+                <dt>Result</dt>
+                <dd class="result">Participants get instant feedback on whether they hit their target, backed by clean JSON endpoints and interactive Swagger API docs.</dd>
               </dl>
             </div>
           </article>
@@ -302,7 +324,7 @@
               <div>
                 <h3>Amerix Health App Advisor</h3>
                 <div class="tool-chips" aria-label="Tools used"><span>HTML5</span><span>CSS3</span><span>JavaScript (ES6+)</span><span>Web Storage API</span></div>
-                <div class="project-links"><button class="plink plink-see" type="button" data-name="Amerix Health App Advisor" data-demo="https://branhamsimiyu8289.github.io/amerix-health-app/" data-repo="https://github.com/branhamsimiyu8289/amerix-health-app"><i class="fa-solid fa-eye" aria-hidden="true"></i> Live Demo</button><a class="plink" href="https://github.com/branhamsimiyu8289/amerix-health-app" target="_blank" rel="noopener" aria-label="Amerix Health App Advisor on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a></div>
+                <div class="project-links"><button class="plink plink-see" type="button" data-name="Amerix Health App Advisor" data-demo="https://branhamsimiyu8289.github.io/amerix-health-app/" data-repo="https://github.com/branhamsimiyu8289/amerix-health-app"><i class="fa-solid fa-eye" aria-hidden="true"></i> Live Demo</button><a class="plink plink-live" href="https://branhamsimiyu8289.github.io/amerix-health-app/" target="_blank" rel="noopener" aria-label="Amerix Health App Advisor live site"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live site</a><a class="plink" href="https://github.com/branhamsimiyu8289/amerix-health-app" target="_blank" rel="noopener" aria-label="Amerix Health App Advisor on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a></div>
               </div>
               <dl class="case">
                 <dt>Problem</dt>
@@ -315,9 +337,49 @@
             </div>
           </article>
 
-          <article id="proj-smp" class="win project" data-category="python">
+          <article id="proj-aimasterclass" class="win project" data-category="python data">
             <div class="win-bar">
-              <span class="file"><i class="fa-brands fa-python" aria-hidden="true"></i> main.py</span>
+              <span class="file"><i class="fa-brands fa-python" aria-hidden="true"></i> ai_automation_hub.py</span>
+              <span class="kind">AI &amp; Automation</span>
+            </div>
+            <div class="project-body grid md:grid-cols-2 gap-8">
+              <div>
+                <h3>AI Masterclass II Automation Hub</h3>
+                <div class="tool-chips" aria-label="Tools used"><span>Python</span><span>FastAPI</span><span>Gemini API</span><span>REST APIs</span><span>Automation</span></div>
+                <div class="project-links"><button class="plink plink-see" type="button" data-name="AI Masterclass II Automation Hub" data-output="out-aimasterclass" data-repo="https://github.com/branhamsimiyu8289/AI-Masterclass-II"><i class="fa-solid fa-eye" aria-hidden="true"></i> Live Demo</button><a class="plink" href="https://github.com/branhamsimiyu8289/AI-Masterclass-II" target="_blank" rel="noopener" aria-label="AI Masterclass II on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a></div>
+              </div>
+              <dl class="case">
+                <dt>Problem</dt>
+                <dd>Handling everyday business tasks—such as Kenyan business correspondence, international market lookups, and multi-category news curation—required fragmented tools and manual typing.</dd>
+                <dt>Solution</dt>
+                <dd>A modular suite of Python automation tools and AI workflows, featuring a Gemini-powered business email drafter, NewsAPI curation service, and secure backend proxy API lookups.</dd>
+                <dt>Result</dt>
+                <dd class="result">Automated repetitive lookup and drafting workflows, accelerated business correspondence, and created reusable production blueprints for API integration.</dd>
+              </dl>
+            </div>
+          </article>
+
+          <article id="proj-kichuma" class="win project" data-category="web">
+            <div class="win-bar">
+              <span class="file"><i class="fa-brands fa-html5" aria-hidden="true"></i> kichuma_structures.html</span>
+              <span class="kind">Website</span>
+            </div>
+            <div class="project-body grid md:grid-cols-2 gap-8">
+              <div>
+                <h3>Kichuma Structures website</h3>
+                <div class="tool-chips" aria-label="Tools used"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>WordPress</span></div>
+                <div class="project-links"><button class="plink plink-see" type="button" data-name="Kichuma Structures website" data-demo="https://kichuma-structures.vercel.app" data-repo="https://github.com/branhamsimiyu8289/kichuma-structures"><i class="fa-solid fa-eye" aria-hidden="true"></i> Live Demo</button><a class="plink plink-live" href="https://kichuma-structures.vercel.app" target="_blank" rel="noopener" aria-label="Kichuma Structures website, live site"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live site</a><a class="plink" href="https://github.com/branhamsimiyu8289/kichuma-structures" target="_blank" rel="noopener" aria-label="Kichuma Structures on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a></div>
+              </div>
+              <dl class="case">
+                <dt>Problem</dt>
+                <dd>The structural engineering and construction provider lacked a modern digital presence to showcase their portfolio to prospective clients.</dd>
+                <dt>Solution</dt>
+                <dd>A clean, responsive and professional website tailored to highlight engineering projects and service offerings, featuring light/dark mode and mobile carousel touch gestures.</dd>
+                <dt>Result</dt>
+                <dd class="result">Increased online visibility and a polished brand image that drives higher client engagement and inquiries across desktop and mobile.</dd>
+              </dl>
+            </div>
+          </article>
               <span class="kind">Check-in app</span>
             </div>
             <div class="project-body grid md:grid-cols-2 gap-8">
@@ -411,8 +473,8 @@
             <div class="project-body grid md:grid-cols-2 gap-8">
               <div>
                 <h3>Titans Cabinet</h3>
-                <div class="tool-chips" aria-label="Tools used"><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Service Workers</span></div>
-                <div class="project-links"><button class="plink plink-see" type="button" data-name="Titans Cabinet" data-demo="https://kichuma-titans.vercel.app" data-repo="https://github.com/branhamsimiyu8289"><i class="fa-solid fa-eye" aria-hidden="true"></i> Live Demo</button><a class="plink plink-live" href="https://kichuma-titans.vercel.app" target="_blank" rel="noopener" aria-label="Install the Titans Cabinet web app"><i class="fa-solid fa-download" aria-hidden="true"></i> Install app</a></div>
+                <div class="tool-chips" aria-label="Tools used"><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Service Workers</span><span>Render</span></div>
+                <div class="project-links"><button class="plink plink-see" type="button" data-name="Titans Cabinet" data-demo="https://titans-yxyx.onrender.com/" data-repo="https://github.com/branhamsimiyu8289"><i class="fa-solid fa-eye" aria-hidden="true"></i> Live Demo</button><a class="plink plink-live" href="https://titans-yxyx.onrender.com/" target="_blank" rel="noopener" aria-label="Play Titans Cabinet live on Render"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live on Render</a></div>
               </div>
               <dl class="case">
                 <dt>Problem</dt>
@@ -675,7 +737,7 @@
       </div>
       <div id="paneOutput" class="term-pane term-text" role="tabpanel" aria-labelledby="tabOutput" hidden>
         <p class="t-dim">[info] Portfolio loaded successfully.</p>
-        <p class="t-dim">[info] 7 featured projects mounted in DOM.</p>
+        <p class="t-dim">[info] 9 featured projects mounted in DOM.</p>
         <p class="t-ok">[ready] Terminal active. Type <span class="t-hl">help</span> to explore.</p>
       </div>
       <div id="paneDebug" class="term-pane term-text" role="tabpanel" aria-labelledby="tabDebug" hidden>
@@ -821,6 +883,36 @@ Enter city names separated by commas: Nairobi, London
    Humidity: 💧 58% | Wind speed: 🌬️ 12.6 km/h
    Sunrise: 🌅 06:21 AM | Sunset: 🌇 06:33 PM
       -----------------------------------</template>
+  <template id="out-aimasterclass">======================================================
+  AI MASTERCLASS II AUTOMATION &amp; WORKFLOW ENGINE
+======================================================
+
+[1] GEMINI BUSINESS EMAIL DRAFTER
+&gt; python -m email_drafter --topic &quot;Q4 Partnership Proposal&quot; --tone &quot;formal&quot;
+[ai-model] Analyzing prompt context &amp; drafting Kenyan business memo...
+------------------------------------------------------
+Subject: Strategic Partnership Proposal — Q4 Collaboration
+Dear Business Partner,
+I hope this finds you well. In line with our recent discussion regarding
+operational synergies, we have prepared an automation framework for your team.
+Best regards,
+Branham Simiyu | Engineering Lead
+------------------------------------------------------
+
+[2] REST COUNTRIES INTELLIGENCE API
+&gt; GET /api/country/kenya
+Status: 200 OK | Latency: 42ms
+{
+  &quot;name&quot;: &quot;Kenya&quot;,
+  &quot;capital&quot;: &quot;Nairobi&quot;,
+  &quot;currency&quot;: &quot;KES (Kenyan Shilling)&quot;,
+  &quot;region&quot;: &quot;East Africa&quot;
+}
+
+[3] NEWS CURATION AGGREGATOR
+&gt; python -m news_api --category &quot;technology&quot;
+Fetched 15 top developer headlines into structured JSON feeds.
+======================================================</template>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 

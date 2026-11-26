@@ -268,13 +268,15 @@
     { label: 'Filter: Python & APIs', run: function () { applyFilter('python'); go('projects'); } },
     { label: 'Filter: Web & PWAs', run: function () { applyFilter('web'); go('projects'); } },
     { label: 'Filter: Data & ML', run: function () { applyFilter('data'); go('projects'); } },
-    { label: 'Project: Kichuma Structures', run: function () { go('proj-kichuma'); } },
-    { label: 'Project: Amerix Health App', run: function () { go('proj-amerix'); } },
+    { label: 'Project: Kiambu Poultry Farm', run: function () { go('proj-poultry'); } },
     { label: 'Project: SMP Tracker', run: function () { go('proj-smp'); } },
+    { label: 'Project: Amerix Health App', run: function () { go('proj-amerix'); } },
+    { label: 'Project: AI Masterclass II', run: function () { go('proj-aimasterclass'); } },
+    { label: 'Project: Kichuma Structures', run: function () { go('proj-kichuma'); } },
     { label: 'Project: SMP Command Centre', run: function () { go('proj-dashboard'); } },
     { label: 'Project: 28-Day Fitness Analysis', run: function () { go('proj-analysis'); } },
     { label: 'Project: Weather App', run: function () { go('proj-weather'); } },
-    { label: 'Project: Titans Cabinet', run: function () { go('proj-titans'); } },
+    { label: 'Project: Titans Cabinet (Render)', run: function () { go('proj-titans'); } },
     { label: 'Download resume', run: function () { $('#resumeBtn').click(); } },
     { label: 'Copy email address', run: copyEmail },
     { label: 'Open WhatsApp', run: function () { window.open('https://wa.me/254786753636', '_blank', 'noopener'); } },
@@ -412,13 +414,15 @@
       'Tools:           Matplotlib, Git, GitHub, RESTful APIs, interactive dashboards'
     ],
     projects: [
-      '1. Kichuma Structures website',
-      '2. Amerix Health App Advisor',
-      '3. SMP Tracker',
-      '4. SMP Command Centre Dashboard',
-      '5. 28-Day Fitness Data Analysis',
-      '6. Weather App',
-      '7. Titans Cabinet (installable game)',
+      '1. Kiambu Poultry Farm System',
+      '2. SMP Tracker',
+      '3. Amerix Health App Advisor',
+      '4. AI Masterclass II Automation Hub',
+      '5. Kichuma Structures website',
+      '6. SMP Command Centre Dashboard',
+      '7. 28-Day Fitness Data Analysis',
+      '8. Weather App',
+      '9. Titans Cabinet (Render)',
       'Run "open projects" for the details.'
     ],
     services: [
@@ -446,9 +450,9 @@
       '3. "Impressive craft with PWAs and vanilla JS... runs silky smooth offline."'
     ],
     stats: [
-      'Total Projects:   7 featured projects',
+      'Total Projects:   9 featured projects',
       'Tech Stack:       FastAPI, Python, JavaScript, HTML5, CSS3, SQL, ML',
-      'Live Demos:       Available on Vercel & GitHub Pages',
+      'Live Demos:       Available on Vercel, Render & GitHub Pages',
       'Status:           Open to freelance & full-time opportunities'
     ],
     sudo: ['Permission denied: Guest user session. Nice try though! :)'],

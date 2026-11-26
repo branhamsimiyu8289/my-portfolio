@@ -271,9 +271,7 @@
     { label: 'Project: Kiambu Poultry Farm', run: function () { go('proj-poultry'); } },
     { label: 'Project: SMP Tracker', run: function () { go('proj-smp'); } },
     { label: 'Project: Amerix Health App', run: function () { go('proj-amerix'); } },
-    { label: 'Project: AI Masterclass II', run: function () { go('proj-aimasterclass'); } },
     { label: 'Project: Kichuma Structures', run: function () { go('proj-kichuma'); } },
-    { label: 'Project: SMP Command Centre', run: function () { go('proj-dashboard'); } },
     { label: 'Project: 28-Day Fitness Analysis', run: function () { go('proj-analysis'); } },
     { label: 'Project: Weather App', run: function () { go('proj-weather'); } },
     { label: 'Project: Titans Cabinet (Render)', run: function () { go('proj-titans'); } },
@@ -417,12 +415,10 @@
       '1. Kiambu Poultry Farm System',
       '2. SMP Tracker',
       '3. Amerix Health App Advisor',
-      '4. AI Masterclass II Automation Hub',
-      '5. Kichuma Structures website',
-      '6. SMP Command Centre Dashboard',
-      '7. 28-Day Fitness Data Analysis',
-      '8. Weather App',
-      '9. Titans Cabinet (Render)',
+      '4. Kichuma Structures website',
+      '5. 28-Day Fitness Data Analysis',
+      '6. Weather App',
+      '7. Titans Cabinet (Render)',
       'Run "open projects" for the details.'
     ],
     services: [
@@ -432,12 +428,12 @@
       '4. Machine learning and predictive solutions'
     ],
     experience: [
-      '2024 - Present: Full-Stack Python & Web Developer (Freelance)',
+      '2026 - Present: Full-Stack Python & Web Developer (Freelance)',
       '  * FastAPI REST APIs, Automation Scripts, Responsive Websites, PWAs',
-      '2024: AI Masterclass & Systems Specialization',
+      '2026: AI & Data Engineering Specialization',
       '  * Pandas, NumPy, Scikit-Learn data science & analytics pipelines',
-      '2023 - 2024: Web Architecture & Frontend Engineering',
-      '  * Modern JavaScript (ES6+), PWA caching, HTML5 & CSS3 layouts'
+      '2026: Web Architecture & Foundations',
+      '  * Started coding journey in 2026; modern JavaScript (ES6+), HTML5, CSS3, Git & deployments'
     ],
     testimonials: [
       '1. "Exceptional responsive platform for Kichuma Structures... increased client inquiries."',
@@ -450,7 +446,7 @@
       '3. "Impressive craft with PWAs and vanilla JS... runs silky smooth offline."'
     ],
     stats: [
-      'Total Projects:   9 featured projects',
+      'Total Projects:   7 featured projects',
       'Tech Stack:       FastAPI, Python, JavaScript, HTML5, CSS3, SQL, ML',
       'Live Demos:       Available on Vercel, Render & GitHub Pages',
       'Status:           Open to freelance & full-time opportunities'

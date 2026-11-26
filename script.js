@@ -268,6 +268,7 @@
     { label: 'Filter: Python & APIs', run: function () { applyFilter('python'); go('projects'); } },
     { label: 'Filter: Web & PWAs', run: function () { applyFilter('web'); go('projects'); } },
     { label: 'Filter: Data & ML', run: function () { applyFilter('data'); go('projects'); } },
+    { label: 'Project: Customer Complaint Reply Drafter', run: function () { go('proj-complaint'); } },
     { label: 'Project: Kiambu Poultry Farm', run: function () { go('proj-poultry'); } },
     { label: 'Project: SMP Tracker', run: function () { go('proj-smp'); } },
     { label: 'Project: Amerix Health App', run: function () { go('proj-amerix'); } },
@@ -412,13 +413,14 @@
       'Tools:           Matplotlib, Git, GitHub, RESTful APIs, interactive dashboards'
     ],
     projects: [
-      '1. Kiambu Poultry Farm System',
-      '2. SMP Tracker',
-      '3. Amerix Health App Advisor',
-      '4. Kichuma Structures website',
-      '5. 28-Day Fitness Data Analysis',
-      '6. Weather App',
-      '7. Titans Cabinet (Render)',
+      '1. Customer Complaint Reply Drafter',
+      '2. Kiambu Poultry Farm System',
+      '3. SMP Tracker',
+      '4. Amerix Health App Advisor',
+      '5. Kichuma Structures website',
+      '6. 28-Day Fitness Data Analysis',
+      '7. Weather App',
+      '8. Titans Cabinet (Render)',
       'Run "open projects" for the details.'
     ],
     services: [
@@ -446,8 +448,8 @@
       '3. "Impressive craft with PWAs and vanilla JS... runs silky smooth offline."'
     ],
     stats: [
-      'Total Projects:   7 featured projects',
-      'Tech Stack:       FastAPI, Python, JavaScript, HTML5, CSS3, SQL, ML',
+      'Total Projects:   8 featured projects',
+      'Tech Stack:       FastAPI, Flask, Python, JavaScript, HTML5, CSS3, SQL, ML',
       'Live Demos:       Available on Vercel, Render & GitHub Pages',
       'Status:           Open to freelance & full-time opportunities'
     ],

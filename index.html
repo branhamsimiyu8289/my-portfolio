@@ -263,13 +263,35 @@
 
         <!-- Category Filters -->
         <div class="project-filters" role="tablist" aria-label="Project category filters">
-          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> All Projects <span class="filter-count">7</span></button>
-          <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false"><i class="fa-brands fa-python" aria-hidden="true"></i> Python &amp; APIs <span class="filter-count">4</span></button>
-          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false"><i class="fa-solid fa-globe" aria-hidden="true"></i> Web &amp; PWAs <span class="filter-count">4</span></button>
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> All Projects <span class="filter-count">8</span></button>
+          <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false"><i class="fa-brands fa-python" aria-hidden="true"></i> Python &amp; APIs <span class="filter-count">5</span></button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false"><i class="fa-solid fa-globe" aria-hidden="true"></i> Web &amp; PWAs <span class="filter-count">5</span></button>
           <button type="button" class="filter-btn" data-filter="data" role="tab" aria-selected="false"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Data &amp; ML <span class="filter-count">2</span></button>
         </div>
 
         <div class="project-list">
+
+          <article id="proj-complaint" class="win project" data-category="python web">
+            <div class="win-bar">
+              <span class="file"><i class="fa-brands fa-python" aria-hidden="true"></i> complaint_reply_drafter.py</span>
+              <span class="kind">AI &amp; Web Tool</span>
+            </div>
+            <div class="project-body grid md:grid-cols-2 gap-8">
+              <div>
+                <h3>Customer Complaint Reply Drafter</h3>
+                <div class="tool-chips" aria-label="Tools used"><span>Python</span><span>Flask</span><span>Gemini AI</span><span>REST API</span><span>WhatsApp</span><span>Render</span></div>
+                <div class="project-links"><button class="plink plink-see" type="button" data-name="Customer Complaint Reply Drafter" data-demo="https://nairobi-complaint-reply-tool.onrender.com/" data-repo="https://github.com/branhamsimiyu8289/customer-complaint"><i class="fa-solid fa-eye" aria-hidden="true"></i> Live Demo</button><a class="plink plink-live" href="https://nairobi-complaint-reply-tool.onrender.com/" target="_blank" rel="noopener" aria-label="Customer Complaint Reply Drafter, live app"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live site</a><a class="plink" href="https://github.com/branhamsimiyu8289/customer-complaint" target="_blank" rel="noopener" aria-label="Customer Complaint Reply Drafter on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a></div>
+              </div>
+              <dl class="case">
+                <dt>Problem</dt>
+                <dd>Small businesses managing customer service on WhatsApp often spend 15–25 minutes drafting responses under pressure, risking defensive, delayed, or awkward replies that lose clients.</dd>
+                <dt>Solution</dt>
+                <dd>A dedicated web tool powered by Python, Flask, and Google Gemini AI (with an automatic offline fallback engine) that crafts calm, empathetic, and de-escalating reply drafts tailored to business configuration parameters.</dd>
+                <dt>Result</dt>
+                <dd class="result">Delivers polite, brand-aligned WhatsApp reply drafts in seconds with automatic contact sign-offs, zero-traceback error validation, and production deployment on Render.</dd>
+              </dl>
+            </div>
+          </article>
 
           <article id="proj-poultry" class="win project" data-category="python web">
             <div class="win-bar">
@@ -675,7 +697,7 @@
       </div>
       <div id="paneOutput" class="term-pane term-text" role="tabpanel" aria-labelledby="tabOutput" hidden>
         <p class="t-dim">[info] Portfolio loaded successfully.</p>
-        <p class="t-dim">[info] 7 featured projects mounted in DOM.</p>
+        <p class="t-dim">[info] 8 featured projects mounted in DOM.</p>
         <p class="t-ok">[ready] Terminal active. Type <span class="t-hl">help</span> to explore.</p>
       </div>
       <div id="paneDebug" class="term-pane term-text" role="tabpanel" aria-labelledby="tabDebug" hidden>

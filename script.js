@@ -399,18 +399,17 @@
       '  theme             switch light and dark',
       '  clear             clear the terminal'
     ],
-    whoami: ['Branham Simiyu, Python and Web Developer'],
+    whoami: ['Branham Simiyu, Python & AI Solutions Developer'],
     about: [
-      'Python and web developer building frontend and backend systems, automated workflows and data-driven applications.',
-      'Core work: FastAPI REST APIs, automation scripts and machine learning for practical problems.',
-      'Responsive websites, PWAs, full-stack tools and live dashboards. Learning UI and UX, React and Node.js, and MongoDB.'
+      'Python and AI developer building practical client tools, automated workflows, and full-stack systems.',
+      'Core work: Generative AI services, FastAPI & Flask REST APIs, workflow automations, and Scikit-Learn predictive models.',
+      'Responsive web apps, offline PWAs, and client dashboards. Continuous focus on AI monetization and entrepreneurship.'
     ],
     skills: [
-      'Languages:       Python, JavaScript, HTML5, CSS3',
-      'Libraries:       FastAPI, Pandas, NumPy, Scikit-Learn',
-      'Specializations: workflow automation, machine learning, data analysis, web scraping, API engineering, website development',
-      'Web:             React.js, responsive websites, PWAs',
-      'Tools:           Matplotlib, Git, GitHub, RESTful APIs, interactive dashboards'
+      'Languages:       Python, JavaScript (ES6+), HTML5, CSS3',
+      'Libraries:       FastAPI, Flask, Google Gemini AI, Scikit-Learn, Pandas, NumPy',
+      'Specializations: AI monetization & entrepreneurship, workflow automation, client AI tools, predictive ML, responsive PWAs',
+      'Tools & Cloud:   Git, GitHub, Render, Vercel, RESTful APIs, Web Storage, SQLite'
     ],
     projects: [
       '1. Customer Complaint Reply Drafter',
@@ -430,12 +429,13 @@
       '4. Machine learning and predictive solutions'
     ],
     experience: [
-      '2026 - Present: Full-Stack Python & Web Developer (Freelance)',
-      '  * FastAPI REST APIs, Automation Scripts, Responsive Websites, PWAs',
-      '2026: AI & Data Engineering Specialization',
-      '  * Pandas, NumPy, Scikit-Learn data science & analytics pipelines',
-      '2026: Web Architecture & Foundations',
-      '  * Started coding journey in 2026; modern JavaScript (ES6+), HTML5, CSS3, Git & deployments'
+      'Oct 2026 - Present: AI Masterclass II — AI Monetization & Client Systems',
+      '  * Production AI tools, workflow automation, digital products, freelancing & client acquisition',
+      '  * Progress tracker: https://github.com/branhamsimiyu8289/AI-Masterclass-II',
+      'Jul 2026 - Sep 2026: AI Masterclass I — Python, ML & Generative AI (10 Weeks)',
+      '  * Fundamentals to GenAI, Scikit-Learn predictive modeling, Pandas/NumPy pipelines & REST APIs',
+      'Feb 2026 - May 2026: Web Engineering Foundations — HTML, CSS & JavaScript (13 Weeks)',
+      '  * 3 weeks HTML5, 4 weeks responsive CSS3 architecture, 6 weeks modern vanilla JavaScript (ES6+)'
     ],
     testimonials: [
       '1. "Exceptional responsive platform for Kichuma Structures... increased client inquiries."',

@@ -16,7 +16,7 @@ A responsive, high-performance personal developer portfolio built with semantic 
   - Includes Customer Complaint Reply Drafter, Kiambu Poultry Farm, SMP Tracker, Amerix Health App, 28-Day Fitness Analysis, Weather App, Kichuma Structures, and Titans Cabinet.
   - Live modal previews and CLI outputs for terminal projects.
 - **Developer Journey & Timeline:**
-  - Git commit-style journey showing 2026 career start, AI & systems specialization, and full-stack engineering milestones.
+  - Structured 2026 progression: Web Foundations in Feb–May (HTML 3w, CSS 4w, JS 6w) ➔ 10-week AI Masterclass I in Jul–Sep (Python, ML & Generative AI) ➔ AI Masterclass II in Oct–Present (AI Monetization, client tools, and entrepreneurship).
 - **Client & Collaborator Reviews:**
   - Verifiable client feedback and peer testimonials.
 - **Command Palette (`Ctrl+K` or `⌘K`):**

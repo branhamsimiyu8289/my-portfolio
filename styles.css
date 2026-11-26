@@ -216,6 +216,7 @@ main h1 { font-size: clamp(38px, 6vw, 76px); line-height: 1.02; letter-spacing: 
 .s-js { color: #f7df1e; }
 .s-html { color: #ff7a4d; }
 .s-react { color: #61dafb; }
+.s-ai { color: #38bdf8; }
 .s-github { color: #f4eff0; }
 
 /* Projects */

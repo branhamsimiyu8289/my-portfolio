@@ -2,7 +2,8 @@
 
 A responsive, high-performance personal developer portfolio built with semantic HTML5, modern CSS3, and vanilla JavaScript. Features an integrated VS Code-styled interactive terminal, category filtering, a command palette, dark/light themes, and PWA capabilities.
 
-🌐 **Live URL:** [https://branhamsimiyu8289.github.io/](https://branhamsimiyu8289.github.io/)
+🌐 **Live URL:** [https://branhamsimiyu8289.github.io/](https://branhamsimiyu8289.github.io/)  
+📄 **Curriculum Vitae:** [RESUME.md](RESUME.md) &bull; [Download PDF](Branham_Simiyu_CV.pdf)
 
 ---
 
@@ -72,6 +73,8 @@ my-portfolio/
 ├── noscript.css       # Fallback styles when JS is disabled
 ├── robots.txt         # Search crawler directives
 ├── sitemap.xml        # Search engine sitemap
+├── Branham_Simiyu_CV.pdf # Updated 2-page curriculum vitae (PDF)
+├── RESUME.md          # Full curriculum vitae (Markdown)
 └── README.md          # Project documentation
 ```
 

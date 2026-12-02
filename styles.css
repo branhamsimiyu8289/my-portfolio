@@ -360,6 +360,13 @@ main h1 { font-size: clamp(38px, 6vw, 76px); line-height: 1.02; letter-spacing: 
   .lg\:gap-14 { gap: 3.5rem; }
   .lg\:gap-16 { gap: 4rem; }
   .hero .orbit-wrap { transform: translateY(-56px); }
+  .hero .actions { flex-wrap: nowrap; gap: clamp(10px, 1vw, 16px); }
+  .hero .actions .btn {
+    flex: 0 0 auto;
+    padding-inline: clamp(10px, 1vw, 16px);
+    font-size: clamp(14px, 1.25vw, 16px);
+    white-space: nowrap;
+  }
 }
 
 /* ---------- Mobile refinements ---------- */

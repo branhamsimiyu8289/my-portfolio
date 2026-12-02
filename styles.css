@@ -457,10 +457,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 @media (max-width: 760px) { .anim [data-anim] { --dx: 26px; } }
 
 /* Ambient motion that never stops */
-.skill i, .service i { animation: bobSm 4.5s ease-in-out infinite; }
+.skill i, .service i { animation: bobSm 3.2s ease-in-out infinite; }
 .skill:nth-child(2n) i, .service:nth-child(2n) i { animation-delay: -1.5s; }
 .skill:nth-child(3n) i, .service:nth-child(3n) i { animation-delay: -3s; }
-@keyframes bobSm { 50% { transform: translateY(-5px); } }
+@keyframes bobSm { 50% { transform: translateY(-10px) scale(1.08); } }
 .c-ok { animation: glow 2.4s ease-in-out infinite; }
 @keyframes glow { 50% { text-shadow: 0 0 10px rgba(155, 227, 184, 0.7); } }
 
@@ -684,7 +684,7 @@ body.modal-open { overflow: hidden; }
                       radial-gradient(circle at 100% 100%, rgba(255, 180, 138, 0.25), transparent 45%);
   }
   .topbar { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--bg); }
-  .skill i, .service i, .c-ok { animation: none; }
+  .service i, .c-ok { animation: none; }
   .skill i.s-react { animation: spin 9s linear infinite; }
 }
 @media (max-width: 760px) {

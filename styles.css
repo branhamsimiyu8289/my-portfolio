@@ -356,11 +356,17 @@ main h1 { font-size: clamp(38px, 6vw, 76px); line-height: 1.02; letter-spacing: 
   .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (min-width: 1024px) {
-  .lg\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .lg\:gap-14 { gap: 3.5rem; }
-  .lg\:gap-16 { gap: 4rem; }
-  .hero .orbit-wrap { transform: translateY(-56px); }
-  .hero .actions { flex-wrap: nowrap; gap: clamp(10px, 1vw, 16px); }
+  .hero .wrap { position: relative; grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .hero .wrap > div:first-child {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
+    column-gap: clamp(32px, 5vw, 64px);
+  }
+  .hero .comment, .hero .status-badge, #hero-title { grid-column: 1; }
+  .hero .lede, .hero .actions { grid-column: 1 / -1; }
+  .hero .lede { max-width: none; margin: 24px 0 32px; }
+  .hero .orbit-wrap { position: absolute; top: 64px; right: var(--pad); margin: 0; }
+  .hero .actions { flex-wrap: nowrap; justify-content: space-evenly; gap: 0; }
   .hero .actions .btn {
     flex: 0 0 auto;
     padding-inline: clamp(10px, 1vw, 16px);

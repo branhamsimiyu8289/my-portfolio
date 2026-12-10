@@ -1,4 +1,4 @@
-# Branham Simiyu — Developer Portfolio
+# Branham Simiyu — My Portfolio
 
 A responsive, high-performance personal developer portfolio built with semantic HTML5, modern CSS3, and vanilla JavaScript. Features an integrated VS Code-styled interactive terminal, category filtering, a command palette, dark/light themes, and PWA capabilities.
 

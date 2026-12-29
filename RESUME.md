@@ -73,7 +73,7 @@ Results-driven **Python and AI Solutions Developer** specializing in architectin
 
 ### 3. SMP Tracker *(Wellness & Habit Prediction API)*
 - **Skills:** Python, FastAPI, Machine Learning, Uvicorn, HTML5, JavaScript
-- **Links:** [GitHub Repository](https://github.com/branhamsimiyu8289/smp-tracker)
+- **Links:** [Live App](https://smp-tracker-ulk6.onrender.com/) | [GitHub Repository](https://github.com/branhamsimiyu8289/smp-tracker)
 - **Problem & Solution:** Assessing wellness check-ins (sleep, water, steps) made it difficult to predict habit adherence. Built a web check-in form backed by a FastAPI service that validates daily submissions and evaluates a 10,000-step goal on the server.
 - **Result & Impact:** Implemented machine learning to predict habit adherence trends; exposed interactive OpenAPI/Swagger and ReDoc documentation for seamless JSON client integration.
 
@@ -96,8 +96,8 @@ Results-driven **Python and AI Solutions Developer** specializing in architectin
 - **Result & Impact:** Evaluated correlation between daily step volume and bench press load; generated structured terminal reports with weekly averages and percentiles.
 
 ### 7. Titans Cabinet *(Progressive Web App)*
-- **Skills:** JavaScript, HTML5, CSS3, Service Workers, Render
-- **Links:** [Live App](https://titans-yxyx.onrender.com/)
+- **Skills:** JavaScript, HTML5, CSS3, Service Workers, Vercel
+- **Links:** [Live App](https://kichuma-titans.vercel.app/)
 - **Problem & Solution:** App-store friction creates barriers for casual players. Built an installable Progressive Web App (PWA) memory-match game featuring botanical and wildlife specimens, levels, and Zen or Time Attack modes.
 - **Result & Impact:** Configured service worker caching strategies for instant offline play, smooth animations, and native-like desktop/mobile installation directly from the browser.
 

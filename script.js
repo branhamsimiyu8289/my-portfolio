@@ -275,7 +275,7 @@
     { label: 'Project: Kichuma Structures', run: function () { go('proj-kichuma'); } },
     { label: 'Project: 28-Day Fitness Analysis', run: function () { go('proj-analysis'); } },
     { label: 'Project: Weather App', run: function () { go('proj-weather'); } },
-    { label: 'Project: Titans Cabinet (Render)', run: function () { go('proj-titans'); } },
+    { label: 'Project: Titans Cabinet (Vercel)', run: function () { go('proj-titans'); } },
     { label: 'Download resume', run: function () { $('#resumeBtn').click(); } },
     { label: 'Copy email address', run: copyEmail },
     { label: 'Open WhatsApp', run: function () { window.open('https://wa.me/254786753636', '_blank', 'noopener'); } },
@@ -419,7 +419,7 @@
       '5. Kichuma Structures website',
       '6. 28-Day Fitness Data Analysis',
       '7. Weather App',
-      '8. Titans Cabinet (Render)',
+      '8. Titans Cabinet (Vercel)',
       'Run "open projects" for the details.'
     ],
     services: [

@@ -36,16 +36,17 @@
 
   /* ---------- Theme ---------- */
   var themeBtn = $('#themeToggle');
+  var themeColorMeta = document.querySelector('meta[name="theme-color"]');
   function currentTheme() { return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark'; }
   function syncThemeButton() {
     var next = currentTheme() === 'dark' ? 'light' : 'dark';
     themeBtn.setAttribute('aria-label', 'Switch to ' + next + ' theme');
     themeBtn.setAttribute('title', 'Switch to ' + next + ' theme');
+    if (themeColorMeta) themeColorMeta.setAttribute('content', currentTheme() === 'dark' ? '#1b1840' : '#fbf6f3');
   }
   function toggleTheme() {
     var next = currentTheme() === 'dark' ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
-    try { localStorage.setItem('theme', next); } catch (e) {}
     syncThemeButton();
     return next;
   }

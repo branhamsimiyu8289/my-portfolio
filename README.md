@@ -27,7 +27,7 @@ A responsive, high-performance personal developer portfolio built with semantic 
 - **Code Snippet Quick Copy:**
   - One-click copy for the `about.py` developer dictionary.
 - **Adaptive Themes:**
-  - Dark and Light mode with persistent local storage and no-flash initial paint.
+  - Loads in light mode by default, with an in-app toggle to switch to dark mode.
 - **GitHub Pages Ready:**
   - Configured with `.nojekyll`, SEO meta tags, OpenGraph protocol, Twitter Cards, `robots.txt`, and `sitemap.xml`.
 

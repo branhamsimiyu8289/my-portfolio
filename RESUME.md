@@ -6,7 +6,7 @@ Nairobi, Kenya *(Open to Remote & Relocation)*
 - **GitHub:** [github.com/branhamsimiyu8289](https://github.com/branhamsimiyu8289)
 - **LinkedIn:** [linkedin.com/in/branham-simiyu](https://www.linkedin.com/in/branham-simiyu)
 - **Telegram:** [@branhamsimiyu76](https://t.me/branhamsimiyu76)
-- **Portfolio:** [branhamsimiyu8289.github.io/my-portfolio](https://branhamsimiyu8289.github.io/my-portfolio/)
+- **Portfolio:** [branham-simiyu.vercel.app](https://branham-simiyu.vercel.app/)
 
 ---
 

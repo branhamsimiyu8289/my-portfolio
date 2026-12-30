@@ -13,8 +13,8 @@ A responsive, high-performance personal developer portfolio built with semantic 
   - Execute commands (`help`, `whoami`, `about`, `skills`, `projects`, `filter <category>`, `experience`, `testimonials`, `stats`, `theme`, `clear`).
   - Realistic multi-tab panel: Terminal, Problems (0 errors, 0 warnings), Output, Debug Console, and Forwarded Ports (`:8000`, `:8080`).
 - **Interactive Project Filtering:**
-  - Dynamic filtering by domain: `All Projects (8)`, `Python & APIs (5)`, `Web & PWAs (5)`, `Data & ML (2)`.
-  - Includes Customer Complaint Reply Drafter, Kiambu Poultry Farm, SMP Tracker, Amerix Health App, 28-Day Fitness Analysis, Weather App, Kichuma Structures, and Titans Cabinet.
+  - Dynamic filtering by domain: `All Projects (9)`, `Python & APIs (6)`, `Web & PWAs (6)`, `Data & ML (2)`.
+  - Includes Customer Complaint Reply Drafter, AI Content Pipeline, Kiambu Poultry Farm, SMP Tracker, Amerix Health App, 28-Day Fitness Analysis, Weather App, Kichuma Structures, and Titans Cabinet.
   - Live modal previews and CLI outputs for terminal projects.
 - **Developer Journey & Timeline:**
   - Structured 2026 progression: Web Foundations in Feb–May (HTML 3w, CSS 4w, JS 6w) ➔ 10-week AI Masterclass I in Jul–Sep (Python, ML & Generative AI) ➔ AI Masterclass II in Oct–Present (AI Monetization, client tools, and entrepreneurship).

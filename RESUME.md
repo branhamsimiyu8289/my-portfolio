@@ -49,6 +49,7 @@ Results-driven **Python and AI Solutions Developer** specializing in architectin
 - Completed an intensive 10-week masterclass transitioning from Python, JavaScript, and Machine Learning fundamentals into Generative AI, automated data pipelines, and full-stack projects.
 - Engineered predictive models using Scikit-Learn, data manipulation workflows with Pandas/NumPy, and high-performance REST APIs.
 - Packaged technical engineering expertise into deployable, monetizable software solutions for commercial clients.
+- **Repository:** [github.com/branhamsimiyu8289/AI-Masterclass-I](https://github.com/branhamsimiyu8289/AI-Masterclass-I)
 
 ### Web Development Foundations — HTML, CSS & JavaScript — Coding Genesis
 **Feb 2026 — May 2026** | *13-Week Structured Software Groundwork (Started Coding in Feb 2026)*

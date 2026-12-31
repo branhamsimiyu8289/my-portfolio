@@ -437,6 +437,7 @@
       '  * Progress tracker: https://github.com/branhamsimiyu8289/AI-Masterclass-II',
       'Jul 2026 - Sep 2026: AI Masterclass I — Python, ML & Generative AI (10 Weeks)',
       '  * Fundamentals to GenAI, Scikit-Learn predictive modeling, Pandas/NumPy pipelines & REST APIs',
+      '  * Repository: https://github.com/branhamsimiyu8289/AI-Masterclass-I',
       'Feb 2026 - May 2026: Web Engineering Foundations — HTML, CSS & JavaScript (13 Weeks)',
       '  * 3 weeks HTML5, 4 weeks responsive CSS3 architecture, 6 weeks modern vanilla JavaScript (ES6+)'
     ],
